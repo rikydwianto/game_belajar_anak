@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f7fafc">
+    <title>Belajar Baca 3D</title>
+    <link rel="stylesheet" href="/styles/main.css">
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "/vendor/three.module.js"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <main class="app-shell" aria-label="Aplikasi Belajar Baca 3D">
+      <section class="scene-panel" aria-label="Kartu baca 3D">
+        <canvas id="scene-canvas"></canvas>
+      </section>
+      <section id="app" class="ui-panel" aria-live="polite"></section>
+    </main>
+
+    <noscript>Aplikasi ini membutuhkan JavaScript untuk berjalan.</noscript>
+    <script type="module" src="/src/app.js"></script>
+  </body>
+</html>

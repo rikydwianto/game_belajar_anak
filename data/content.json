@@ -1,0 +1,1042 @@
+[
+  {
+    "id": "huruf-a",
+    "level": "4-6",
+    "type": "huruf",
+    "label": "a",
+    "display": "A",
+    "example": "ayam",
+    "aliases": ["a"],
+    "difficulty": 1
+  },
+  {
+    "id": "huruf-b",
+    "level": "4-6",
+    "type": "huruf",
+    "label": "b",
+    "display": "B",
+    "example": "bola",
+    "aliases": ["b", "be"],
+    "difficulty": 1
+  },
+  {
+    "id": "huruf-c",
+    "level": "4-6",
+    "type": "huruf",
+    "label": "c",
+    "display": "C",
+    "example": "cicak",
+    "aliases": ["c", "ce"],
+    "difficulty": 1
+  },
+  {
+    "id": "huruf-d",
+    "level": "4-6",
+    "type": "huruf",
+    "label": "d",
+    "display": "D",
+    "example": "dadu",
+    "aliases": ["d", "de"],
+    "difficulty": 1
+  },
+  {
+    "id": "huruf-e",
+    "level": "4-6",
+    "type": "huruf",
+    "label": "e",
+    "display": "E",
+    "example": "elang",
+    "aliases": ["e"],
+    "difficulty": 1
+  },
+  {
+    "id": "huruf-f",
+    "level": "4-6",
+    "type": "huruf",
+    "label": "f",
+    "display": "F",
+    "example": "foto",
+    "aliases": ["f", "ef"],
+    "difficulty": 1
+  },
+  {
+    "id": "huruf-g",
+    "level": "4-6",
+    "type": "huruf",
+    "label": "g",
+    "display": "G",
+    "example": "gigi",
+    "aliases": ["g", "ge"],
+    "difficulty": 1
+  },
+  {
+    "id": "huruf-h",
+    "level": "4-6",
+    "type": "huruf",
+    "label": "h",
+    "display": "H",
+    "example": "hari",
+    "aliases": ["h", "ha"],
+    "difficulty": 1
+  },
+  {
+    "id": "huruf-i",
+    "level": "4-6",
+    "type": "huruf",
+    "label": "i",
+    "display": "I",
+    "example": "ikan",
+    "aliases": ["i"],
+    "difficulty": 1
+  },
+  {
+    "id": "huruf-j",
+    "level": "4-6",
+    "type": "huruf",
+    "label": "j",
+    "display": "J",
+    "example": "jari",
+    "aliases": ["j", "je"],
+    "difficulty": 1
+  },
+  {
+    "id": "huruf-k",
+    "level": "4-6",
+    "type": "huruf",
+    "label": "k",
+    "display": "K",
+    "example": "kuda",
+    "aliases": ["k", "ka"],
+    "difficulty": 1
+  },
+  {
+    "id": "huruf-l",
+    "level": "4-6",
+    "type": "huruf",
+    "label": "l",
+    "display": "L",
+    "example": "lampu",
+    "aliases": ["l", "el"],
+    "difficulty": 1
+  },
+  {
+    "id": "huruf-m",
+    "level": "4-6",
+    "type": "huruf",
+    "label": "m",
+    "display": "M",
+    "example": "meja",
+    "aliases": ["m", "em"],
+    "difficulty": 1
+  },
+  {
+    "id": "huruf-n",
+    "level": "4-6",
+    "type": "huruf",
+    "label": "n",
+    "display": "N",
+    "example": "nasi",
+    "aliases": ["n", "en"],
+    "difficulty": 1
+  },
+  {
+    "id": "huruf-o",
+    "level": "4-6",
+    "type": "huruf",
+    "label": "o",
+    "display": "O",
+    "example": "obor",
+    "aliases": ["o"],
+    "difficulty": 1
+  },
+  {
+    "id": "huruf-p",
+    "level": "4-6",
+    "type": "huruf",
+    "label": "p",
+    "display": "P",
+    "example": "padi",
+    "aliases": ["p", "pe"],
+    "difficulty": 1
+  },
+  {
+    "id": "huruf-q",
+    "level": "4-6",
+    "type": "huruf",
+    "label": "q",
+    "display": "Q",
+    "example": "qori",
+    "aliases": ["q", "kiu"],
+    "difficulty": 1
+  },
+  {
+    "id": "huruf-r",
+    "level": "4-6",
+    "type": "huruf",
+    "label": "r",
+    "display": "R",
+    "example": "roti",
+    "aliases": ["r", "er"],
+    "difficulty": 1
+  },
+  {
+    "id": "huruf-s",
+    "level": "4-6",
+    "type": "huruf",
+    "label": "s",
+    "display": "S",
+    "example": "sapu",
+    "aliases": ["s", "es"],
+    "difficulty": 1
+  },
+  {
+    "id": "huruf-t",
+    "level": "4-6",
+    "type": "huruf",
+    "label": "t",
+    "display": "T",
+    "example": "tali",
+    "aliases": ["t", "te"],
+    "difficulty": 1
+  },
+  {
+    "id": "huruf-u",
+    "level": "4-6",
+    "type": "huruf",
+    "label": "u",
+    "display": "U",
+    "example": "ular",
+    "aliases": ["u"],
+    "difficulty": 1
+  },
+  {
+    "id": "huruf-v",
+    "level": "4-6",
+    "type": "huruf",
+    "label": "v",
+    "display": "V",
+    "example": "vas",
+    "aliases": ["v", "ve"],
+    "difficulty": 1
+  },
+  {
+    "id": "huruf-w",
+    "level": "4-6",
+    "type": "huruf",
+    "label": "w",
+    "display": "W",
+    "example": "wortel",
+    "aliases": ["w", "we"],
+    "difficulty": 1
+  },
+  {
+    "id": "huruf-x",
+    "level": "4-6",
+    "type": "huruf",
+    "label": "x",
+    "display": "X",
+    "example": "xilofon",
+    "aliases": ["x", "eks"],
+    "difficulty": 1
+  },
+  {
+    "id": "huruf-y",
+    "level": "4-6",
+    "type": "huruf",
+    "label": "y",
+    "display": "Y",
+    "example": "yoyo",
+    "aliases": ["y", "ye"],
+    "difficulty": 1
+  },
+  {
+    "id": "huruf-z",
+    "level": "4-6",
+    "type": "huruf",
+    "label": "z",
+    "display": "Z",
+    "example": "zebra",
+    "aliases": ["z", "zet"],
+    "difficulty": 1
+  },
+  {
+    "id": "suku-ba",
+    "level": "7-9",
+    "type": "sukuKata",
+    "label": "ba",
+    "display": "BA",
+    "example": "baju",
+    "aliases": ["ba"],
+    "difficulty": 1
+  },
+  {
+    "id": "suku-bi",
+    "level": "7-9",
+    "type": "sukuKata",
+    "label": "bi",
+    "display": "BI",
+    "example": "bibir",
+    "aliases": ["bi"],
+    "difficulty": 1
+  },
+  {
+    "id": "suku-bu",
+    "level": "7-9",
+    "type": "sukuKata",
+    "label": "bu",
+    "display": "BU",
+    "example": "buku",
+    "aliases": ["bu"],
+    "difficulty": 1
+  },
+  {
+    "id": "suku-be",
+    "level": "7-9",
+    "type": "sukuKata",
+    "label": "be",
+    "display": "BE",
+    "example": "bebek",
+    "aliases": ["be"],
+    "difficulty": 1
+  },
+  {
+    "id": "suku-bo",
+    "level": "7-9",
+    "type": "sukuKata",
+    "label": "bo",
+    "display": "BO",
+    "example": "bola",
+    "aliases": ["bo"],
+    "difficulty": 1
+  },
+  {
+    "id": "suku-ma",
+    "level": "7-9",
+    "type": "sukuKata",
+    "label": "ma",
+    "display": "MA",
+    "example": "mama",
+    "aliases": ["ma"],
+    "difficulty": 1
+  },
+  {
+    "id": "suku-mi",
+    "level": "7-9",
+    "type": "sukuKata",
+    "label": "mi",
+    "display": "MI",
+    "example": "mie",
+    "aliases": ["mi", "mie"],
+    "difficulty": 1
+  },
+  {
+    "id": "suku-mu",
+    "level": "7-9",
+    "type": "sukuKata",
+    "label": "mu",
+    "display": "MU",
+    "example": "muka",
+    "aliases": ["mu"],
+    "difficulty": 1
+  },
+  {
+    "id": "suku-pa",
+    "level": "7-9",
+    "type": "sukuKata",
+    "label": "pa",
+    "display": "PA",
+    "example": "padi",
+    "aliases": ["pa"],
+    "difficulty": 1
+  },
+  {
+    "id": "suku-pi",
+    "level": "7-9",
+    "type": "sukuKata",
+    "label": "pi",
+    "display": "PI",
+    "example": "pipi",
+    "aliases": ["pi"],
+    "difficulty": 1
+  },
+  {
+    "id": "suku-pu",
+    "level": "7-9",
+    "type": "sukuKata",
+    "label": "pu",
+    "display": "PU",
+    "example": "pukat",
+    "aliases": ["pu"],
+    "difficulty": 1
+  },
+  {
+    "id": "suku-la",
+    "level": "7-9",
+    "type": "sukuKata",
+    "label": "la",
+    "display": "LA",
+    "example": "lari",
+    "aliases": ["la"],
+    "difficulty": 1
+  },
+  {
+    "id": "suku-li",
+    "level": "7-9",
+    "type": "sukuKata",
+    "label": "li",
+    "display": "LI",
+    "example": "lima",
+    "aliases": ["li"],
+    "difficulty": 1
+  },
+  {
+    "id": "suku-lu",
+    "level": "7-9",
+    "type": "sukuKata",
+    "label": "lu",
+    "display": "LU",
+    "example": "lucu",
+    "aliases": ["lu"],
+    "difficulty": 1
+  },
+  {
+    "id": "suku-sa",
+    "level": "7-9",
+    "type": "sukuKata",
+    "label": "sa",
+    "display": "SA",
+    "example": "sapu",
+    "aliases": ["sa"],
+    "difficulty": 1
+  },
+  {
+    "id": "suku-si",
+    "level": "7-9",
+    "type": "sukuKata",
+    "label": "si",
+    "display": "SI",
+    "example": "siku",
+    "aliases": ["si"],
+    "difficulty": 1
+  },
+  {
+    "id": "suku-su",
+    "level": "7-9",
+    "type": "sukuKata",
+    "label": "su",
+    "display": "SU",
+    "example": "susu",
+    "aliases": ["su"],
+    "difficulty": 1
+  },
+  {
+    "id": "kata-bola",
+    "level": "7-9",
+    "type": "kata",
+    "label": "bola",
+    "display": "BO LA",
+    "example": "bola merah",
+    "aliases": ["bola", "bo la"],
+    "difficulty": 2
+  },
+  {
+    "id": "kata-baca",
+    "level": "7-9",
+    "type": "kata",
+    "label": "baca",
+    "display": "BA CA",
+    "example": "baca buku",
+    "aliases": ["baca", "ba ca"],
+    "difficulty": 2
+  },
+  {
+    "id": "kata-buku",
+    "level": "7-9",
+    "type": "kata",
+    "label": "buku",
+    "display": "BU KU",
+    "example": "buku baru",
+    "aliases": ["buku", "bu ku"],
+    "difficulty": 2
+  },
+  {
+    "id": "kata-mata",
+    "level": "7-9",
+    "type": "kata",
+    "label": "mata",
+    "display": "MA TA",
+    "example": "mata saya",
+    "aliases": ["mata", "ma ta"],
+    "difficulty": 2
+  },
+  {
+    "id": "kata-sapu",
+    "level": "7-9",
+    "type": "kata",
+    "label": "sapu",
+    "display": "SA PU",
+    "example": "sapu lidi",
+    "aliases": ["sapu", "sa pu"],
+    "difficulty": 2
+  },
+  {
+    "id": "kata-roti",
+    "level": "7-9",
+    "type": "kata",
+    "label": "roti",
+    "display": "RO TI",
+    "example": "roti tawar",
+    "aliases": ["roti", "ro ti"],
+    "difficulty": 2
+  },
+  {
+    "id": "kata-mama",
+    "level": "7-9",
+    "type": "kata",
+    "label": "mama",
+    "display": "MA MA",
+    "example": "mama makan",
+    "aliases": ["mama", "ma ma"],
+    "difficulty": 2
+  },
+  {
+    "id": "kata-papa",
+    "level": "7-9",
+    "type": "kata",
+    "label": "papa",
+    "display": "PA PA",
+    "example": "papa baca",
+    "aliases": ["papa", "pa pa"],
+    "difficulty": 2
+  },
+  {
+    "id": "kata-pipi",
+    "level": "7-9",
+    "type": "kata",
+    "label": "pipi",
+    "display": "PI PI",
+    "example": "pipi merah",
+    "aliases": ["pipi", "pi pi"],
+    "difficulty": 2
+  },
+  {
+    "id": "kata-susu",
+    "level": "7-9",
+    "type": "kata",
+    "label": "susu",
+    "display": "SU SU",
+    "example": "susu putih",
+    "aliases": ["susu", "su su"],
+    "difficulty": 2
+  },
+  {
+    "id": "kata-kaki",
+    "level": "7-9",
+    "type": "kata",
+    "label": "kaki",
+    "display": "KA KI",
+    "example": "kaki saya",
+    "aliases": ["kaki", "ka ki"],
+    "difficulty": 2
+  },
+  {
+    "id": "kata-kuku",
+    "level": "7-9",
+    "type": "kata",
+    "label": "kuku",
+    "display": "KU KU",
+    "example": "kuku bersih",
+    "aliases": ["kuku", "ku ku"],
+    "difficulty": 2
+  },
+  {
+    "id": "kata-nasi",
+    "level": "7-9",
+    "type": "kata",
+    "label": "nasi",
+    "display": "NA SI",
+    "example": "nasi putih",
+    "aliases": ["nasi", "na si"],
+    "difficulty": 2
+  },
+  {
+    "id": "kata-ikan",
+    "level": "7-9",
+    "type": "kata",
+    "label": "ikan",
+    "display": "I KAN",
+    "example": "ikan kecil",
+    "aliases": ["ikan", "i kan"],
+    "difficulty": 2
+  },
+  {
+    "id": "kata-apel",
+    "level": "7-9",
+    "type": "kata",
+    "label": "apel",
+    "display": "A PEL",
+    "example": "apel merah",
+    "aliases": ["apel", "a pel"],
+    "difficulty": 2
+  },
+  {
+    "id": "kata-topi",
+    "level": "7-9",
+    "type": "kata",
+    "label": "topi",
+    "display": "TO PI",
+    "example": "topi biru",
+    "aliases": ["topi", "to pi"],
+    "difficulty": 2
+  },
+  {
+    "id": "kata-tali",
+    "level": "7-9",
+    "type": "kata",
+    "label": "tali",
+    "display": "TA LI",
+    "example": "tali panjang",
+    "aliases": ["tali", "ta li"],
+    "difficulty": 2
+  },
+  {
+    "id": "kata-lima",
+    "level": "7-9",
+    "type": "kata",
+    "label": "lima",
+    "display": "LI MA",
+    "example": "lima jari",
+    "aliases": ["lima", "li ma"],
+    "difficulty": 2
+  },
+  {
+    "id": "kata-kuda",
+    "level": "7-9",
+    "type": "kata",
+    "label": "kuda",
+    "display": "KU DA",
+    "example": "kuda lari",
+    "aliases": ["kuda", "ku da"],
+    "difficulty": 2
+  },
+  {
+    "id": "kata-meja",
+    "level": "7-9",
+    "type": "kata",
+    "label": "meja",
+    "display": "ME JA",
+    "example": "meja kayu",
+    "aliases": ["meja", "me ja"],
+    "difficulty": 2
+  },
+  {
+    "id": "kata-pintu",
+    "level": "7-9",
+    "type": "kata",
+    "label": "pintu",
+    "display": "PIN TU",
+    "example": "pintu rumah",
+    "aliases": ["pintu", "pin tu"],
+    "difficulty": 3
+  },
+  {
+    "id": "kata-kursi",
+    "level": "7-9",
+    "type": "kata",
+    "label": "kursi",
+    "display": "KUR SI",
+    "example": "kursi kecil",
+    "aliases": ["kursi", "kur si"],
+    "difficulty": 3
+  },
+  {
+    "id": "kata-kucing",
+    "level": "7-9",
+    "type": "kata",
+    "label": "kucing",
+    "display": "KU CING",
+    "example": "kucing lucu",
+    "aliases": ["kucing", "ku cing"],
+    "difficulty": 3
+  },
+  {
+    "id": "kata-burung",
+    "level": "7-9",
+    "type": "kata",
+    "label": "burung",
+    "display": "BU RUNG",
+    "example": "burung kecil",
+    "aliases": ["burung", "bu rung"],
+    "difficulty": 3
+  },
+  {
+    "id": "kata-kereta",
+    "level": "10-plus",
+    "type": "kata",
+    "label": "kereta",
+    "display": "KERETA",
+    "example": "kereta api",
+    "aliases": ["kereta", "kereta api"],
+    "difficulty": 2
+  },
+  {
+    "id": "kata-sekolah",
+    "level": "10-plus",
+    "type": "kata",
+    "label": "sekolah",
+    "display": "SEKOLAH",
+    "example": "pergi sekolah",
+    "aliases": ["sekolah"],
+    "difficulty": 2
+  },
+  {
+    "id": "kata-bendera",
+    "level": "10-plus",
+    "type": "kata",
+    "label": "bendera",
+    "display": "BENDERA",
+    "example": "bendera merah putih",
+    "aliases": ["bendera"],
+    "difficulty": 3
+  },
+  {
+    "id": "kata-keluarga",
+    "level": "10-plus",
+    "type": "kata",
+    "label": "keluarga",
+    "display": "KELUARGA",
+    "example": "keluarga saya",
+    "aliases": ["keluarga"],
+    "difficulty": 3
+  },
+  {
+    "id": "kata-belajar",
+    "level": "10-plus",
+    "type": "kata",
+    "label": "belajar",
+    "display": "BELAJAR",
+    "example": "belajar baca",
+    "aliases": ["belajar"],
+    "difficulty": 3
+  },
+  {
+    "id": "kata-bermain",
+    "level": "10-plus",
+    "type": "kata",
+    "label": "bermain",
+    "display": "BERMAIN",
+    "example": "bermain bola",
+    "aliases": ["bermain"],
+    "difficulty": 3
+  },
+  {
+    "id": "kata-membaca",
+    "level": "10-plus",
+    "type": "kata",
+    "label": "membaca",
+    "display": "MEMBACA",
+    "example": "membaca buku",
+    "aliases": ["membaca"],
+    "difficulty": 3
+  },
+  {
+    "id": "kata-berlari",
+    "level": "10-plus",
+    "type": "kata",
+    "label": "berlari",
+    "display": "BERLARI",
+    "example": "berlari pagi",
+    "aliases": ["berlari"],
+    "difficulty": 3
+  },
+  {
+    "id": "kata-pelajaran",
+    "level": "10-plus",
+    "type": "kata",
+    "label": "pelajaran",
+    "display": "PELAJARAN",
+    "example": "pelajaran bahasa",
+    "aliases": ["pelajaran"],
+    "difficulty": 4
+  },
+  {
+    "id": "kata-perpustakaan",
+    "level": "10-plus",
+    "type": "kata",
+    "label": "perpustakaan",
+    "display": "PERPUSTAKAAN",
+    "example": "buku perpustakaan",
+    "aliases": ["perpustakaan"],
+    "difficulty": 4
+  },
+  {
+    "id": "kata-menulis",
+    "level": "10-plus",
+    "type": "kata",
+    "label": "menulis",
+    "display": "MENULIS",
+    "example": "menulis cerita",
+    "aliases": ["menulis"],
+    "difficulty": 3
+  },
+  {
+    "id": "kata-menggambar",
+    "level": "10-plus",
+    "type": "kata",
+    "label": "menggambar",
+    "display": "MENGGAMBAR",
+    "example": "menggambar rumah",
+    "aliases": ["menggambar"],
+    "difficulty": 3
+  },
+  {
+    "id": "kata-bersepeda",
+    "level": "10-plus",
+    "type": "kata",
+    "label": "bersepeda",
+    "display": "BERSEPEDA",
+    "example": "bersepeda pagi",
+    "aliases": ["bersepeda"],
+    "difficulty": 3
+  },
+  {
+    "id": "kata-bernyanyi",
+    "level": "10-plus",
+    "type": "kata",
+    "label": "bernyanyi",
+    "display": "BERNYANYI",
+    "example": "bernyanyi riang",
+    "aliases": ["bernyanyi"],
+    "difficulty": 3
+  },
+  {
+    "id": "kata-jendela",
+    "level": "10-plus",
+    "type": "kata",
+    "label": "jendela",
+    "display": "JENDELA",
+    "example": "jendela kamar",
+    "aliases": ["jendela"],
+    "difficulty": 3
+  },
+  {
+    "id": "kata-halaman",
+    "level": "10-plus",
+    "type": "kata",
+    "label": "halaman",
+    "display": "HALAMAN",
+    "example": "halaman rumah",
+    "aliases": ["halaman"],
+    "difficulty": 3
+  },
+  {
+    "id": "kata-pelangi",
+    "level": "10-plus",
+    "type": "kata",
+    "label": "pelangi",
+    "display": "PELANGI",
+    "example": "warna pelangi",
+    "aliases": ["pelangi"],
+    "difficulty": 3
+  },
+  {
+    "id": "kata-matahari",
+    "level": "10-plus",
+    "type": "kata",
+    "label": "matahari",
+    "display": "MATAHARI",
+    "example": "matahari pagi",
+    "aliases": ["matahari"],
+    "difficulty": 3
+  },
+  {
+    "id": "kata-makanan",
+    "level": "10-plus",
+    "type": "kata",
+    "label": "makanan",
+    "display": "MAKANAN",
+    "example": "makanan sehat",
+    "aliases": ["makanan"],
+    "difficulty": 3
+  },
+  {
+    "id": "kata-minuman",
+    "level": "10-plus",
+    "type": "kata",
+    "label": "minuman",
+    "display": "MINUMAN",
+    "example": "minuman hangat",
+    "aliases": ["minuman"],
+    "difficulty": 3
+  },
+  {
+    "id": "kata-bersama",
+    "level": "10-plus",
+    "type": "kata",
+    "label": "bersama",
+    "display": "BERSAMA",
+    "example": "belajar bersama",
+    "aliases": ["bersama"],
+    "difficulty": 3
+  },
+  {
+    "id": "kata-bercerita",
+    "level": "10-plus",
+    "type": "kata",
+    "label": "bercerita",
+    "display": "BERCERITA",
+    "example": "bercerita seru",
+    "aliases": ["bercerita"],
+    "difficulty": 4
+  },
+  {
+    "id": "kata-kebersihan",
+    "level": "10-plus",
+    "type": "kata",
+    "label": "kebersihan",
+    "display": "KEBERSIHAN",
+    "example": "menjaga kebersihan",
+    "aliases": ["kebersihan"],
+    "difficulty": 4
+  },
+  {
+    "id": "kata-persahabatan",
+    "level": "10-plus",
+    "type": "kata",
+    "label": "persahabatan",
+    "display": "PERSAHABATAN",
+    "example": "cerita persahabatan",
+    "aliases": ["persahabatan"],
+    "difficulty": 4
+  },
+  {
+    "id": "kata-berpetualang",
+    "level": "10-plus",
+    "type": "kata",
+    "label": "berpetualang",
+    "display": "BERPETUALANG",
+    "example": "berpetualang bersama",
+    "aliases": ["berpetualang"],
+    "difficulty": 4
+  },
+  {
+    "id": "kalimat-saya-baca-buku",
+    "level": "kalimat",
+    "type": "kalimat",
+    "label": "saya baca buku",
+    "display": "Saya baca buku.",
+    "example": "",
+    "aliases": ["saya baca buku"],
+    "difficulty": 1
+  },
+  {
+    "id": "kalimat-ibu-makan-nasi",
+    "level": "kalimat",
+    "type": "kalimat",
+    "label": "ibu makan nasi",
+    "display": "Ibu makan nasi.",
+    "example": "",
+    "aliases": ["ibu makan nasi"],
+    "difficulty": 1
+  },
+  {
+    "id": "kalimat-adi-main-bola",
+    "level": "kalimat",
+    "type": "kalimat",
+    "label": "adi main bola",
+    "display": "Adi main bola.",
+    "example": "",
+    "aliases": ["adi main bola"],
+    "difficulty": 1
+  },
+  {
+    "id": "kalimat-ani-minum-susu",
+    "level": "kalimat",
+    "type": "kalimat",
+    "label": "ani minum susu",
+    "display": "Ani minum susu.",
+    "example": "",
+    "aliases": ["ani minum susu"],
+    "difficulty": 1
+  },
+  {
+    "id": "kalimat-budi-cuci-tangan",
+    "level": "kalimat",
+    "type": "kalimat",
+    "label": "budi cuci tangan",
+    "display": "Budi cuci tangan.",
+    "example": "",
+    "aliases": ["budi cuci tangan"],
+    "difficulty": 2
+  },
+  {
+    "id": "kalimat-kakak-membaca-cerita",
+    "level": "kalimat",
+    "type": "kalimat",
+    "label": "kakak membaca cerita",
+    "display": "Kakak membaca cerita.",
+    "example": "",
+    "aliases": ["kakak membaca cerita"],
+    "difficulty": 2
+  },
+  {
+    "id": "kalimat-ayah-membeli-roti",
+    "level": "kalimat",
+    "type": "kalimat",
+    "label": "ayah membeli roti",
+    "display": "Ayah membeli roti.",
+    "example": "",
+    "aliases": ["ayah membeli roti"],
+    "difficulty": 2
+  },
+  {
+    "id": "kalimat-siti-menyiram-bunga",
+    "level": "kalimat",
+    "type": "kalimat",
+    "label": "siti menyiram bunga",
+    "display": "Siti menyiram bunga.",
+    "example": "",
+    "aliases": ["siti menyiram bunga"],
+    "difficulty": 2
+  },
+  {
+    "id": "kalimat-rina-pergi-ke-sekolah",
+    "level": "kalimat",
+    "type": "kalimat",
+    "label": "rina pergi ke sekolah",
+    "display": "Rina pergi ke sekolah.",
+    "example": "",
+    "aliases": ["rina pergi ke sekolah"],
+    "difficulty": 3
+  },
+  {
+    "id": "kalimat-kami-belajar-bersama",
+    "level": "kalimat",
+    "type": "kalimat",
+    "label": "kami belajar bersama",
+    "display": "Kami belajar bersama.",
+    "example": "",
+    "aliases": ["kami belajar bersama"],
+    "difficulty": 3
+  },
+  {
+    "id": "kalimat-matahari-bersinar-terang",
+    "level": "kalimat",
+    "type": "kalimat",
+    "label": "matahari bersinar terang",
+    "display": "Matahari bersinar terang.",
+    "example": "",
+    "aliases": ["matahari bersinar terang"],
+    "difficulty": 3
+  },
+  {
+    "id": "kalimat-anak-anak-bermain-di-halaman",
+    "level": "kalimat",
+    "type": "kalimat",
+    "label": "anak anak bermain di halaman",
+    "display": "Anak-anak bermain di halaman.",
+    "example": "",
+    "aliases": ["anak anak bermain di halaman", "anak-anak bermain di halaman"],
+    "difficulty": 4
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "name": "belajar-baca-3d",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node server/server.js",
+    "start": "node server/server.js",
+    "prod": "node server/server.js"
+  },
+  "dependencies": {
+    "three": "^0.165.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "playwright": "^1.60.0"
+  }
+}

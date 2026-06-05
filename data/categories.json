@@ -1,0 +1,18 @@
+[
+  {
+    "id": "membaca",
+    "label": "MEMBACA",
+    "title": "Petualangan Membaca",
+    "description": "Huruf, suku kata, kata, kalimat, mic, dan pilihan suara.",
+    "status": "ready",
+    "preview": ["A", "BA", "BACA"]
+  },
+  {
+    "id": "berhitung",
+    "label": "BERHITUNG",
+    "title": "Petualangan Berhitung",
+    "description": "Angka, urutan, besar kecil, operasi dasar, dan soal cerita AI.",
+    "status": "ready",
+    "preview": ["AI", "7-?", "2x3"]
+  }
+]

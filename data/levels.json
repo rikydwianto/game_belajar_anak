@@ -1,0 +1,30 @@
+[
+  {
+    "id": "4-6",
+    "label": "4-6 Tahun",
+    "title": "Kenal Huruf",
+    "description": "Huruf A-Z dan bunyi dasar",
+    "defaultItemCount": 8
+  },
+  {
+    "id": "7-9",
+    "label": "7-9 Tahun",
+    "title": "Suku Kata",
+    "description": "Suku kata dan kata pendek",
+    "defaultItemCount": 10
+  },
+  {
+    "id": "10-plus",
+    "label": "10+ Tahun",
+    "title": "Kata Lanjutan",
+    "description": "Kata lebih panjang dan gabungan bunyi",
+    "defaultItemCount": 10
+  },
+  {
+    "id": "kalimat",
+    "label": "Kalimat",
+    "title": "Baca Kalimat",
+    "description": "Satu kartu berisi satu kalimat pendek",
+    "defaultItemCount": 6
+  }
+]

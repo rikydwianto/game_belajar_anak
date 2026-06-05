@@ -1,0 +1,11 @@
+node_modules/
+.env
+.DS_Store
+Thumbs.db
+cache/progress.json
+cache/*.json
+cache/*.tmp
+cache/verify-*.png
+cache/recordings/*
+!cache/.gitkeep
+!cache/recordings/.gitkeep
